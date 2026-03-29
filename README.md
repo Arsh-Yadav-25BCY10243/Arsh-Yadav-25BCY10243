@@ -1,5 +1,12 @@
-## Hi there 👋
+# 🎓 Academic Profile 
 
+**Full Name:** Arsh Yadav
+
+**Degree and Branch:** Bachelor of Technology (B.Tech) in [Your Specific Branch, e.g., Computer Science and Engineering]
+
+**Current Academic Year:** First Year (Second Semester)
+
+**What I Hope to Learn:** Over the course of my degree, I hope to seamlessly connect the theory I learn in classes like digital forensics and network systems with hands-on offensive security practices, mastering penetration testing environments like Kali Linux to eventually secure my OSCP certification.
 <!--
 **Arsh-Yadav-25BCY10243/Arsh-Yadav-25BCY10243** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
