@@ -2,7 +2,7 @@
 
 **Full Name:** Arsh Yadav
 
-**Degree and Branch:** Bachelor of Technology (B.Tech) in [Your Specific Branch, e.g., Computer Science and Engineering]
+**Degree and Branch:** Bachelor of Technology (B.Tech) in Computer Science and Engineering with specializzation in Cybersecurity and Digital Forensics.
 
 **Current Academic Year:** First Year (Second Semester)
 
